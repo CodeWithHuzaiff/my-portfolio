@@ -1,13 +1,10 @@
-# Aria Template
+# Aria
 
-This is a personal blog, portfolio, or blog template created for [Astro](https://astro.build).
+A minimalist personal blog and portfolio built with **React**, **Vite**, **React Router**, and **Tailwind CSS**, adapted from the Aria design.
 
-Astro port of [aria](https://github.com/static-templates/aria).
+## Scripts
 
-![Aria Template Cover Photo](https://github.com/ccbikai/astro-aria/blob/main/public/assets/images/cover.png?raw=true)
-
-You can install this theme with the [Astro](https://astro.build) command like so:
-
-```js
-npm create astro@latest -- --template ccbikai/astro-aria
-```
+- `pnpm dev` — Start the Vite development server
+- `pnpm build` — Type-check with TypeScript and build the production bundle in `dist/`
+- `pnpm preview` — Preview the production build locally
+- `pnpm check` — Run Biome formatting and lint checks

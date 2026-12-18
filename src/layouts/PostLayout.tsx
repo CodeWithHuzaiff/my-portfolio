@@ -1,0 +1,27 @@
+import type { ReactNode } from "react";
+import MainLayout from "./MainLayout";
+
+interface PostLayoutProps {
+	title: string;
+	children: ReactNode;
+}
+
+export default function PostLayout({ title, children }: PostLayoutProps) {
+	return (
+		<MainLayout title={title}>
+			<main className="relative z-30 max-w-4xl pb-1 mx-auto mt-10 bg-white dark:bg-neutral-950 md:rounded-t-md text-neutral-900">
+				<div className="relative flex flex-col px-5 pt-6 border-t border-b-0 md:border-r md:border-l md:pt-20 lg:px-0 justify-stretch md:rounded-t-2xl border-neutral-200 dark:border-neutral-800">
+					<div className="absolute top-0 left-0 hidden w-px h-full mt-1 -translate-x-px md:block bg-gradient-to-b from-transparent to-white dark:to-neutral-950" />
+					<div className="absolute top-0 right-0 hidden w-px h-full mt-1 translate-x-px md:block bg-gradient-to-b from-transparent to-white dark:to-neutral-950" />
+					<h1 className="w-full max-w-2xl mx-auto text-3xl font-bold leading-tight tracking-tighter text-left md:mb-12 md:text-4xl dark:text-neutral-100 lg:text-5xl md:leading-none">
+						{title}
+					</h1>
+				</div>
+
+				<article className="w-full max-w-2xl mx-auto mb-20 prose-sm prose px-7 lg:px-0 lg:prose-lg dark:prose-invert">
+					{children}
+				</article>
+			</main>
+		</MainLayout>
+	);
+}

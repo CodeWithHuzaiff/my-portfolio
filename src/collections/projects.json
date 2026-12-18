@@ -1,44 +1,37 @@
 [
 	{
-		"name": "BroadcastChannel",
-		"description": "Turn your Telegram Channel into a MicroBlog.",
-		"image": "https://github.html.zone/miantiao-me/BroadcastChannel",
-		"url": "https://memo.miantiao.me"
+		"name": "StayNest",
+		"category": "Full-Stack Web Development",
+		"description": "An accommodation booking platform inspired by Airbnb. Built with a full-stack architecture, featuring user authentication, property listings, image uploads, and location-based functionality.",
+		"technologies": [
+			"Node.js",
+			"Express.js",
+			"MongoDB",
+			"EJS",
+			"Passport.js",
+			"Cloudinary",
+			"Mapbox"
+		],
+		"image": "https://opengraph.githubassets.com/1/CodeWithHuzaiff/StayNest",
+		"url": "https://staynest-18dv.onrender.com/",
+		"codeUrl": "https://github.com/CodeWithHuzaiff/StayNest"
 	},
 	{
-		"name": "aigc-weekly",
-		"description": "An AIGC curation weekly powered by an agentic AI agent.",
-		"image": "https://github.html.zone/miantiao-me/aigc-weekly",
-		"url": "https://aigc-weekly.agi.li"
+		"name": "Spotify Clone",
+		"category": "Web App",
+		"description": "A pixel-perfect frontend clone of Spotify featuring a modern music player UI, responsive sidebar navigation, playlist browsing, and playback controls. Demonstrates strong CSS and JavaScript skills with attention to UI/UX detail.",
+		"technologies": ["JavaScript"],
+		"image": "https://opengraph.githubassets.com/1/CodeWithHuzaiff/spotify-clone",
+		"url": "https://spotify00.netlify.app/",
+		"codeUrl": "https://github.com/CodeWithHuzaiff/spotify-clone"
 	},
 	{
-		"name": "Sink",
-		"description": "A simple, speedy, and secure link shortener with analytics, running 100% on Cloudflare.",
-		"image": "https://github.html.zone/miantiao-me/Sink",
-		"url": "https://Sink.Cool"
-	},
-	{
-		"name": "ssh-ai-chat",
-		"description": "Chat with AI over SSH.",
-		"image": "https://github.html.zone/miantiao-me/ssh-ai-chat",
-		"url": "https://chat.agi.li"
-	},
-	{
-		"name": "cloud-code",
-		"description": "Cloud Code (Cloudflare + OpenCode), running OpenCode on Cloudflare to build a dedicated cloud Agent for you.",
-		"image": "https://github.html.zone/miantiao-me/cloud-code",
-		"url": "https://github.com/miantiao-me/cloud-code"
-	},
-	{
-		"name": "bm.md",
-		"description": "A better Markdown formatting assistant with one-click output for WeChat Official Accounts, web pages, and images.",
-		"image": "https://github.html.zone/miantiao-me/bm.md",
-		"url": "https://bm.md"
-	},
-	{
-		"name": "hacker-podcast",
-		"description": "An AI-powered Hacker News podcast that fetches trending stories daily, summarizes them with AI, and turns them into audio episodes.",
-		"image": "https://github.html.zone/miantiao-me/hacker-podcast",
-		"url": "https://hacker-podcast.agi.li"
+		"name": "Currency Exchange Web App",
+		"category": "Web App",
+		"description": "A dynamic currency converter application that fetches real-time exchange rates from an external API. Features include multi-currency support, swap functionality, and a clean, responsive interface.",
+		"technologies": ["JavaScript"],
+		"image": "https://opengraph.githubassets.com/1/CodeWithHuzaiff/Currency-Exchange",
+		"url": "https://currencyexchange12.netlify.app/",
+		"codeUrl": "https://github.com/CodeWithHuzaiff/Currency-Exchange"
 	}
 ]

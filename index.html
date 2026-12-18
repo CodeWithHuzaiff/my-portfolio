@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huzaif</title>
+    <meta
+      name="description"
+      content="Mohammad Huzaif is a Computer Science undergraduate and Full-Stack Developer interested in building modern web applications, solving problems, and exploring technology."
+    />
+    <link rel="canonical" href="https://mohammadhuzaif.me" />
+
+    <!-- Used to add dark mode right away, adding here prevents any flicker -->
+    <script>
+      if (typeof Storage !== "undefined") {
+        if (
+          localStorage.getItem("dark_mode") &&
+          localStorage.getItem("dark_mode") === "true"
+        ) {
+          document.documentElement.classList.add("dark");
+        }
+      }
+    </script>
+
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+  </head>
+  <body class="antialiased bg-white dark:bg-neutral-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
