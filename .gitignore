@@ -1,6 +1,7 @@
 # build output
 dist/
 dist-ssr/
+.vscode/
 
 # dependencies
 node_modules/

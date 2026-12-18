@@ -26,16 +26,10 @@ export default function HomePage() {
 						<p className="mb-3 text-lg font-medium text-neutral-800 dark:text-neutral-200">
 							I build things for the web.
 						</p>
-						<p className="mb-4 text-base text-neutral-600 dark:text-neutral-400">
-							I&apos;m a MERN stack programmer living in Kashmir.{" "}
-							<br className="hidden lg:block" />I focus on Web development.
-						</p>
 						<p className="mb-5 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
-							I work with modern web technologies and enjoy building
-							applications that combine clean interfaces with reliable backend
-							systems. I enjoy turning ideas into practical applications,
-							exploring new technologies, and continuously improving as a
-							developer.
+							I&apos;m a MERN-Stack Developer from Kashmir. I
+							build modern web applications, solve problems, and turn
+							ideas into practical digital products.
 						</p>
 						<p className="mb-2 font-semibold text-neutral-800 dark:text-neutral-200">
 							I can help you out with:

@@ -12,12 +12,10 @@ import Header from "./components/Header";
 import SquareLines from "./components/SquareLines";
 import HomePage from "./pages/HomePage";
 
-const PostsPage = lazy(() => import("./pages/PostsPage"));
 const ProjectsPage = lazy(() => import("./pages/ProjectsPage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const ContactPage = lazy(() => import("./pages/ContactPage"));
 const AdminPage = lazy(() => import("./pages/AdminPage"));
-const PostPage = lazy(() => import("./pages/PostPage"));
 
 function ScrollToTop() {
 	const { pathname } = useLocation();
@@ -50,12 +48,10 @@ export default function App() {
 			<Routes>
 				<Route element={<AppShell />}>
 					<Route path="/" element={<HomePage />} />
-					<Route path="/posts" element={<PostsPage />} />
 					<Route path="/projects" element={<ProjectsPage />} />
 					<Route path="/about" element={<AboutPage />} />
 					<Route path="/contact" element={<ContactPage />} />
 					<Route path="/admin" element={<AdminPage />} />
-					<Route path="/post/:slug" element={<PostPage />} />
 					<Route path="*" element={<Navigate to="/" replace />} />
 				</Route>
 			</Routes>

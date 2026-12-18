@@ -30,7 +30,7 @@ export default function AboutPage() {
 			<section className="relative z-20 max-w-2xl mx-auto my-12 px-7 lg:px-0">
 				<PageHeading
 					title="About Me"
-					description="Hello 👋 I'm Huzaif, a Full-Stack Engineer from Kashmir. I'm passionate about building new products and learning new technology."
+					description="Hello 👋 I'm Huzaif, a Computer Science undergraduate at Chandigarh University and a Full-Stack Developer from Jammu & Kashmir. I'm passionate about building new products and learning new technology."
 				/>
 
 				<img

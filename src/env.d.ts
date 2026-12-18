@@ -8,15 +8,3 @@ interface ImportMetaEnv {
 interface ImportMeta {
 	readonly env: ImportMetaEnv;
 }
-
-declare module "virtual:posts-meta" {
-	export interface PostMeta {
-		slug: string;
-		title: string;
-		description: string;
-		dateFormatted: string;
-		link: string;
-	}
-
-	export const postsMeta: PostMeta[];
-}
